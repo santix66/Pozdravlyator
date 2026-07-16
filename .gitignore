@@ -1,0 +1,31 @@
+## Игнорируем папки сборки
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+
+## Игнорируем базу данных
+*.db
+*.db-shm
+*.db-wal
+
+## Игнорируем настройки редакторов
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+
+## Игнорируем временные файлы
+*.tmp
+*.temp
+*.log
+*.cache
+
+## Игнорируем NuGet пакеты
+packages/
+*.nupkg
+
+## Игнорируем системные файлы
+Thumbs.db
+Desktop.ini
